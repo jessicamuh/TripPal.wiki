@@ -1,5 +1,6 @@
 > You have a forecast of how many story points your team can complete during this sprint. The forecast along with its rationale are documented in your git’s repo. </br>
 
+Our story points can be viewed in our Azure Board: https://dev.azure.com/jmuh/TripPal/_boards/board/t/TripPal%20Team/Issues
 
 > You decomposed stories into tasks. The tasks are clearly listed in your sprint backlog. </br>
 
