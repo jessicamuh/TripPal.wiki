@@ -20,6 +20,23 @@ Update your burndown chart. Make sure the URL or images are available in your Gi
 > You have conducted multiple Daily Scrums. You have evidence of at least one daily scrum documented in your git’s repo, should cover the following three items: What did you do in the last 24 hours that helped the Development Team meet the Sprint Goal? Annotate your team's response so it's clear which team members did which activities. What will you do in the next 24 hours to help the Development Team meet the Sprint Goal? Annotate your team's response so it's clear which team members plan to do which activities. Do you see any impediment that prevents you or the Development Team from meeting the Sprint Goal? What are the impediments? What is your impediment removal plan?</br>
 
 * Scrum on March 20, 2022: no picture taken </br>
+  * For this scrum meeting, we discussing that we will have one less team member as Fremont Lowe has dropped the class and discussed the roles for each team member going forward and went over what we have done so far.
+  * Jessica: 
+     * Last 24 Hours: Setting up dev environment for front end work. Sprint planning
+     * Next 24 Hours: Keep setting up dev environment for front end development and meet with team on features. 
+     * Impediments: none
+  * Makeen: 
+     * Last 24 Hours: Updating Azure story board. 
+     * Next 24 Hours: Continue to add to the Azure story board and participate in meetings with the team. 
+     * Impediments: none
+  * Djemila: 
+     * Last 24 Hours: Updating Azure story board. 
+     * Next 24 Hours: Continue to add to the Azure story board and participate in meetings with the team. 
+     * Impediments: none
+  * Graceiux: 
+     * Last 24 Hours: Setting up dev environment for front end work. Sprint planning. 
+     * Next 24 Hours: Keep setting up dev environment for front end development and meet with team on features. 
+     * Impediments: none
 * Scrum on March 24, 2022:
 
 
