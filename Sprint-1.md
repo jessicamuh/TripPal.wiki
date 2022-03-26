@@ -57,7 +57,7 @@ Update your burndown chart. Make sure the URL or images are available in your Gi
 * Scrum on March 26, 2022:
   * Jessica: 
      * Last 24 Hours: Worked on UI front end
-     * Next 24 Hours: continue to work on UI front end and attend meetings with the team. 
+     * Next 24 Hours: continue to work on UI front end and put together Sprint 1 for submission
      * Impediments: none
   * Makeen: 
      * Last 24 Hours: Updating Azure story board and mobbing with team
