@@ -1,10 +1,10 @@
 > You have a forecast of how many story points your team can complete during this sprint. The forecast along with its rationale are documented in your git’s repo. </br>
 
-Our story points can be viewed in our Backlog: https://dev.azure.com/jmuh/TripPal/_backlogs/backlog/TripPal%20Team/Issues
+Our story points can be viewed in our Backlog: https://dev.azure.com/jmuh/TripPal/_sprints/backlog/TripPal%20Team/TripPal/Sprint%201
 
 > You decomposed stories into tasks. The tasks are clearly listed in your sprint backlog. </br>
 
-Our stories have been made into tasks and have been assigned to a team member, can be viewed here: https://dev.azure.com/jmuh/TripPal/_backlogs/backlog/TripPal%20Team/Issues
+Our stories have been made into tasks and have been assigned to a team member, can be viewed here: https://dev.azure.com/jmuh/TripPal/_sprints/backlog/TripPal%20Team/TripPal/Sprint%201
 
 
 > Your sprint backlog, including both stories and tasks, is represented in a kanban board. The kanban board, or a URL of the kanban board (from your online management tool), is documented in your git’s repo. I should be able to view the board.
