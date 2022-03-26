@@ -74,7 +74,7 @@ Update your burndown chart. Make sure the URL or images are available in your Gi
 
 
 > There is evidence that you paired or mobbed on your code. The evidence could be a photo or video of your team working together, or it could be some other kind of evidence. The evidence is included in your GitHub repo.</br>
-
+https://github.com/jessicamuh/TripPal/blob/main/imagesfolder/Screenshot%20(106).png
 
 > There is evidence that you are building your product test-first. There is at least 1 BDD / A-TDD test in your test suite, and it passes. There are at least 10 unit tests in your test suite, and they all pass.</br>
 
