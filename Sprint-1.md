@@ -60,11 +60,11 @@ Update your burndown chart. Make sure the URL or images are available in your Gi
      * Next 24 Hours: continue to work on UI front end and attend meetings with the team. 
      * Impediments: none
   * Makeen: 
-     * Last 24 Hours: Updating Azure story board. 
+     * Last 24 Hours: Updating Azure story board and mobbing with team
      * Next 24 Hours: Continue to add to the Azure story board and participate in meetings with the team. 
      * Impediments: none
   * Djemila: 
-     * Last 24 Hours: Updating Azure story board. 
+     * Last 24 Hours: Updating Azure story board mobbing with team.
      * Next 24 Hours: Continue to add to the Azure story board and participate in meetings with the team. 
      * Impediments: none
   * Graceiux: 
