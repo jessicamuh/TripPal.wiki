@@ -54,7 +54,7 @@ Update your burndown chart. Make sure the URL or images are available in your Gi
      * Last 24 Hours: Working on UI front end and Sprint planning. 
      * Next 24 Hours: Continue working on UI front end and set up backend environment 
      * Impediments: none
-* Scrum on March 24, 2022:
+* Scrum on March 26, 2022:
   * Jessica: 
      * Last 24 Hours: Worked on UI front end
      * Next 24 Hours: continue to work on UI front end and attend meetings with the team. 
