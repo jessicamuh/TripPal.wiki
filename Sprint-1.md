@@ -80,6 +80,6 @@ Update your burndown chart. Make sure the URL or images are available in your Gi
 
 
 > Your team conducts a Sprint Review. There should be an evidence to that.</br>
-
+https://github.com/jessicamuh/TripPal/blob/main/imagesfolder/IMG_3502.jpg
 
 > Your product increment is working software—the completed stories in this sprint must be reflected in the application/product (in form of features) and ready to show to your customer. A link to your working prototype should be documented in your git repo.</br>
