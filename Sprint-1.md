@@ -75,6 +75,7 @@ Burndown Chart in excel format is located here: https://github.com/jessicamuh/Tr
 
 
 > There is evidence that you paired or mobbed on your code. The evidence could be a photo or video of your team working together, or it could be some other kind of evidence. The evidence is included in your GitHub repo.</br>
+
 Photo Evidence: https://github.com/jessicamuh/TripPal/blob/main/imagesfolder/Screenshot%20(106).png
 
 > There is evidence that you are building your product test-first. There is at least 1 BDD / A-TDD test in your test suite, and it passes. There are at least 10 unit tests in your test suite, and they all pass.</br>
@@ -82,6 +83,7 @@ Photo Evidence: https://github.com/jessicamuh/TripPal/blob/main/imagesfolder/Scr
 The 10 unit tests are located: https://github.com/jessicamuh/TripPal/tree/jessicasbranch/unittest
 
 > Your team conducts a Sprint Review. There should be an evidence to that.</br>
+
 Photo Evidence: https://github.com/jessicamuh/TripPal/blob/main/imagesfolder/IMG_3502.jpg
 
 > Your product increment is working software—the completed stories in this sprint must be reflected in the application/product (in form of features) and ready to show to your customer. A link to your working prototype should be documented in your git repo.</br>
