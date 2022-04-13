@@ -6,6 +6,8 @@ https://dev.azure.com/jmuh/TripPal/_sprints/backlog/TripPal%20Team/TripPal/Sprin
 
 > You decomposed stories into tasks. The tasks are clearly listed in your sprint backlog.
 
+Our stories have been made into tasks and have been assigned to a team member, can be viewed here: https://dev.azure.com/jmuh/TripPal/_sprints/backlog/TripPal%20Team/TripPal/Sprint%201
+
 
 > Your sprint backlog, including both stories and tasks, is represented in a kanban board. The kanban board, or a URL of the kanban board (from your online management tool), is documented in your git’s repo. I should be able to view the board.
 [Update your sprint backlog task board. Make sure the URL or images are available in your git’s repo].
