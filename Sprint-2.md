@@ -1,5 +1,8 @@
 > You have a forecast of how many story points your team can complete during this sprint. Your forecast is based on the Yesterday's Weather forecasting pattern. The forecast along with its rationale are documented in your git’s repo.
 
+Our story points can be viewed in our Backlog: 
+https://dev.azure.com/jmuh/TripPal/_sprints/backlog/TripPal%20Team/TripPal/Sprint%201
+
 
 > You decomposed stories into tasks. The tasks are clearly listed in your sprint backlog.
 
