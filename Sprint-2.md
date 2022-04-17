@@ -40,6 +40,7 @@ https://github.com/jessicamuh/TripPal/blob/main/documentation/Screenshot%20(112)
 
 > Your team conducts a Sprint Review. There should be an evidence to that.
 
+Evidence of Sprint Review: https://github.com/jessicamuh/TripPal/blob/main/documentation/April14ScrumMeeting.PNG
 
 > You have a Continuous Integration (CI) system running in your project. The CI system automatically builds your code every time you merge to master. The CI system executes your tests every time it builds the code. Your rationale for the CI tool used (i.e., why did you use this CI tool?) is clearly documented in your git repo, plus the evidence/link is included in your git’s repo.
 Optional: You have a Continuous Deployment system running. The CD system deploys your software to a production-like environment. The CD system executes additional tests of your software in the production-like environment. The CD system deploys your software to a live production environment. Your live production environment works properly. The evidence/link is included in your git’s repo.
