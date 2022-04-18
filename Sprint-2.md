@@ -37,6 +37,8 @@ https://github.com/jessicamuh/TripPal/blob/main/documentation/Screenshot%20(112)
 
 > There is evidence that you are building your product test-first. There are at least 2 BDD / A-TDD test in your test suite (at least 1 new one this sprint), and it passes. There are at least 20 unit tests in your test suite (at least 10 new unit tests this sprint), and they all pass.
 
+10 new unit tests were executed and passed: https://github.com/jessicamuh/TripPal/blob/main/documentation/Screenshot%20(57).png
+
 
 > Your team conducts a Sprint Review. There should be an evidence to that.
 
