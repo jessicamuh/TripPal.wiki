@@ -48,48 +48,48 @@ Optional: You have a Continuous Deployment system running. The CD system deploys
 
 > Your product increment is working software—the completed stories in this sprint must be reflected in the application/product (in form of features) and ready to show to your customer. A link to your work-in-progress application should be documented in your git’s repo.
 
-The following is the instructions on how to run the working product: 
+* The following is the instructions on how to run the working product: 
 How to Run the Back End : Spring Boot Rest API ( Java)
 
-Download java 11 or above : check the version from command line with java –version
+* Download java 11 or above : check the version from command line with java –version
 
-Download maven : check the installation with command mvn –version from command line.
+* Download maven : check the installation with command mvn –version from command line.
 
-Download mysql : check the installation with command ; mysql –version from command line.
+* Download mysql : check the installation with command ; mysql –version from command line.
 
-Create a mysql user after a successful connection with the root user.
+* Create a mysql user after a successful connection with the root user.
 
-To connect to mysql : mysql -u root -p  (password created during installation )
+* To connect to mysql : mysql -u root -p  (password created during installation )
 
-To create new user after connection : create user ‘username’@’localhost’ identified by ‘password’ ;   (replace username and password with your own)
+* To create new user after connection : create user ‘username’@’localhost’ identified by ‘password’ ;   (replace username and password with your own)
 Grand the new user permission: grand all privileges on *.* to ‘username’@’localhost’ with grant option. ( replace username with that you created)
 
-Exit mysql and reconnect to check if the new user can connect and create a database: myslq -u username -p 
+* Exit mysql and reconnect to check if the new user can connect and create a database: myslq -u username -p 
 
-Create the database : create database trippal (trippal is database name. Any name will work ) 
+* Create the database : create database trippal (trippal is database name. Any name will work ) 
 
-After creating the database and successful connection, create a file in the home directory called application.prod.properties (this is needed to load all the configurations concerning Spring boot connection to the database. Spring Boot will load all the configurations and the properties from the file. 
+* After creating the database and successful connection, create a file in the home directory called application.prod.properties (this is needed to load all the configurations concerning Spring boot connection to the database. Spring Boot will load all the configurations and the properties from the file. 
 
-Insert these data in the application.prod.properties
+* Insert these data in the application.prod.properties
 
-spring.jpa.hibernate.ddl-auto=create
+* spring.jpa.hibernate.ddl-auto=create
 
-spring.datasource.url=jdbc:mysql://${MYSQL_HOST:localhost}:3306/databasename(replace database with the name of the database you created)l
+* spring.datasource.url=jdbc:mysql://${MYSQL_HOST:localhost}:3306/databasename(replace database with the name of the database you created)l
 
-spring.datasource.username=username  ( replace username with the created username) 
+* spring.datasource.username=username  ( replace username with the created username) 
 
-spring.datasource.password= password ( replace password with the one created during the create of the user )
+* spring.datasource.password= password ( replace password with the one created during the create of the user )
 
-spring.jpa.show-sql: true
+* spring.jpa.show-sql: true
 
-spring.jpa.properties.hibernate.format_sql=true
+* spring.jpa.properties.hibernate.format_sql=true
 
-spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.MySQL8Dialect
+* spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.MySQL8Dialect
 
-aws.access.key= "will be sent if needed to run the app for connection to aws s3 for image storage"
+* aws.access.key= "will be sent if needed to run the app for connection to aws s3 for image storage"
  		
-aws.secret.key = "will be sent if needed to run the app for connection to aws s3 for image storage"
+* aws.secret.key = "will be sent if needed to run the app for connection to aws s3 for image storage"
 
-s3.region.name=us-east-2
+* s3.region.name=us-east-2
 
-s3.bucket.name=”will be sent if needed to run the app for connection to aws s3 for image storage”
+* s3.bucket.name=”will be sent if needed to run the app for connection to aws s3 for image storage”
