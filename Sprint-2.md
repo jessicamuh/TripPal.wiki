@@ -48,7 +48,7 @@ Optional: You have a Continuous Deployment system running. The CD system deploys
 
 > Your product increment is working software—the completed stories in this sprint must be reflected in the application/product (in form of features) and ready to show to your customer. A link to your work-in-progress application should be documented in your git’s repo.
 
-* The following is the instructions on how to run the working product: 
+The following is the instructions on how to run the working product: 
 How to Run the Back End : Spring Boot Rest API ( Java)
 
 * Download java 11 or above : check the version from command line with java –version
