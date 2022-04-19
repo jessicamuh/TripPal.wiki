@@ -50,6 +50,8 @@ Optional: You have a Continuous Deployment system running. The CD system deploys
 
 CI Tool we used was Azure Pipelines. 
 
+Integration link: https://github.com/jessicamuh/TripPal/blob/frontend_projects/src/app/services/.github/workflows/integration.yml
+
 * Integration workflow : works when we  make a pull request , we want to run the job of building and running the test. 
 
 * How does it work, it only works when we make a pull request : build  successful ( create and merge the branch will trigger the build ) All tests passed.
