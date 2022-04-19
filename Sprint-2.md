@@ -48,6 +48,16 @@ Evidence of Sprint Review: https://github.com/jessicamuh/TripPal/blob/main/docum
 > You have a Continuous Integration (CI) system running in your project. The CI system automatically builds your code every time you merge to master. The CI system executes your tests every time it builds the code. Your rationale for the CI tool used (i.e., why did you use this CI tool?) is clearly documented in your git repo, plus the evidence/link is included in your git’s repo.
 Optional: You have a Continuous Deployment system running. The CD system deploys your software to a production-like environment. The CD system executes additional tests of your software in the production-like environment. The CD system deploys your software to a live production environment. Your live production environment works properly. The evidence/link is included in your git’s repo.
 
+CI Tool we used was Azure Pipelines. 
+
+* Integration workflow : works when we  make a pull request , we want to run the job of building and running the test. 
+
+* How does it work, it only works when we make a pull request : build  successful ( create and merge the branch will trigger the build ) All tests passed.
+
+* Here are the steps : 1. checkout into the branch (main branch into the new branch) 2. Set  up node into Umbutu servers that is un in GitHub (we specify the node version)
+
+* To install all the dependencies which we enter 'run rpm' and 'run npm run build'(to run the build)
+
 
 > Your product increment is working software—the completed stories in this sprint must be reflected in the application/product (in form of features) and ready to show to your customer. A link to your work-in-progress application should be documented in your git’s repo.
 
