@@ -34,6 +34,7 @@ Our Azure Board link: https://dev.azure.com/jmuh/TripPal/_boards/board/t/TripPal
 
 > Your team conducts a Sprint Review. There should be an evidence to that.
 
+Daily Scrum Evidence: https://github.com/jessicamuh/TripPal/blob/main/documentation/Scrum%20Meetings%20weeks%204.18_4.30.png
 
 > You have a Continuous Integration (CI) system running in your project. The CI system automatically builds your code every time you merge to master. The CI system executes your tests every time it builds the code. Your rationale for the CI tool used (i.e., why did you use this CI tool?) is clearly documented in your git repo, plus the evidence/link is included in your git’s repo.
 Optional: You have a Continuous Deployment system running. The CD system deploys your software to a production-like environment. The CD system executes additional tests of your software in the production-like environment. The CD system deploys your software to a live production environment. Your live production environment works properly. The evidence/link is included in your git’s repo.
