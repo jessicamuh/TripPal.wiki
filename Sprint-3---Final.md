@@ -15,7 +15,7 @@ Our Azure Board link: https://dev.azure.com/jmuh/TripPal/_boards/board/t/TripPal
 > You have a sprint burndown chart. On the x-axis, you display time markers in units of 1 day. On the y-axis, you display story points remaining to get done. There is a linear curve descending from left to right; the leftmost point of the curve is number of story points in your sprint at sprint day 1; the rightmost point is 0 story points remaining on the last day of the sprint. The burndown chart, or the URL of the burndown chart (from your online management tool), is documented in your git’s repo. I should be able to view the burndown chart.
 [Update your burndown chart. Make sure the URL or images are available in your git’s repo.]
 
-
+Burndown Chart located:https://github.com/jessicamuh/TripPal/blob/main/documentation/burndowngraph.png
 
 > You have conducted multiple Daily Scrums. You have evidence of at least one daily scrum documented in your git’s repo, should cover the following three items:
 -What did you do in the last 24 hours that helped the Development Team meet the Sprint Goal? Annotate your team's response so it's clear which team members did which activities.
