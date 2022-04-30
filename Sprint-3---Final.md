@@ -30,7 +30,8 @@ Burndown Chart located: https://github.com/jessicamuh/TripPal/blob/main/document
 
 > There is evidence that you are building your product test-first. There are at least 2 BDD / A-TDD test in your test suite (at least 1 new one this sprint), and it passes. There are at least 20 unit tests in your test suite (at least 10 new unit tests this sprint), and they all pass.
 
-
+16 new unit tests were executed, 12 passed: https://github.com/jessicamuh/TripPal/blob/main/documentation/unittests_0430.png
+Unit tests are located:https://github.com/jessicamuh/TripPal/blob/frontend_projects/src/app/signup/aboutme/aboutme.component.ts
 
 > Your team conducts a Sprint Review. There should be an evidence to that.
 
