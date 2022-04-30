@@ -34,6 +34,10 @@ Burndown Chart located: https://github.com/jessicamuh/TripPal/blob/main/document
 
 Unit tests are located: https://github.com/jessicamuh/TripPal/blob/frontend_projects/src/app/signup/aboutme/aboutme.component.ts
 
+https://github.com/jessicamuh/TripPal/blob/frontend_projects/src/app/signup/children/children.component.ts
+
+https://github.com/jessicamuh/TripPal/blob/frontend_projects/src/app/signup/credentials/credentials.component.ts
+
 > Your team conducts a Sprint Review. There should be an evidence to that.
 
 Daily Scrum Evidence: https://github.com/jessicamuh/TripPal/blob/main/documentation/Scrum%20Meetings%20weeks%204.18_4.30.png
