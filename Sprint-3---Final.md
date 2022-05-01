@@ -59,8 +59,8 @@ Integration link: https://github.com/jessicamuh/TripPal/blob/frontend_projects/s
 
 > Your product increment is working software—the completed stories in this sprint must be reflected in the application/product (in form of features) and ready to show to your customer. A link to your work-in-progress application should be documented in your git’s repo.
 
-The following is the instructions on how to run the working product: 
 How to Run the Back End : Spring Boot Rest API ( Java)
+
 
 * Download java 11 or above : check the version from command line with java –version
 
@@ -70,37 +70,43 @@ How to Run the Back End : Spring Boot Rest API ( Java)
 
 * Create a mysql user after a successful connection with the root user.
 
-* To connect to mysql : mysql -u root -p  (password created during installation )
+* To connect to mysql : mysql -u root -p  (password created during installation )
 
-* To create new user after connection : create user ‘username’@’localhost’ identified by ‘password’ ;   (replace username and password with your own)
-Grand the new user permission: grand all privileges on *.* to ‘username’@’localhost’ with grant option. ( replace username with that you created)
+* To create new user after connection : create user ‘username’@’localhost’ identified by ‘password’ ;   (replace username and password with your own)
 
-* Exit mysql and reconnect to check if the new user can connect and create a database: myslq -u username -p 
+* Grand the new user permission: grand all privileges on *.* to ‘username’@’localhost’ with grant option. ( replace username with that you created)
 
-* Create the database : create database trippal (trippal is database name. Any name will work ) 
+* Exit mysql and reconnect to check if the new user can connect and create a database: myslq -u username -p 
 
-* After creating the database and successful connection, create a file in the home directory called application.prod.properties (this is needed to load all the configurations concerning Spring boot connection to the database. Spring Boot will load all the configurations and the properties from the file. 
+* Create the database : create database trippal (trippal is database name. Any name will work ) 
+
+* After creating the database and successful connection, create a file in the home directory called application.prod.properties (this is needed to load all the configurations concerning Spring boot connection to the database. Spring Boot will load all the configurations and the properties from the file. 
 
 * Insert these data in the application.prod.properties
 
-* spring.jpa.hibernate.ddl-auto=create
+* * spring.jpa.hibernate.ddl-auto=create
+* * spring.datasource.url=jdbc:mysql://${MYSQL_HOST:localhost}:3306/databasename(replace database with the name of the database you created)l
+* * spring.datasource.username=username  ( replace username with the created username) 
+* * spring.datasource.password= password ( replace password with the one created during the create of the user )
+* * spring.jpa.show-sql: true
+* * spring.jpa.properties.hibernate.format_sql=true
+* * spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.MySQL8Dialect
+* * aws.access.key= "will be sent if needed to run the app for connection to aws s3 for image storage"
+* * aws.secret.key = "will be sent if needed to run the app for connection to aws s3 for image storage"
+* * s3.region.name=us-east-2
+* * s3.bucket.name=”will be sent if needed to run the app for connection to aws s3 for image storage”
 
-* spring.datasource.url=jdbc:mysql://${MYSQL_HOST:localhost}:3306/databasename(replace database with the name of the database you created)l
 
-* spring.datasource.username=username  ( replace username with the created username) 
+* Clone the backend from github: with git clone command  and run it with Intelij Idea ( for better experience) . Before running the app , run this command : mvn clean install. 
 
-* spring.datasource.password= password ( replace password with the one created during the create of the user )
 
-* spring.jpa.show-sql: true
+How to Run the Front End: Angular 
 
-* spring.jpa.properties.hibernate.format_sql=true
+* Install node : version 12 and above are all fine . Check installation with command : node –version
 
-* spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.MySQL8Dialect
+* Install angular cli (command line interface)  with command : npm install -g @angular/cli . Check installation with command : ng –version. 
 
-* aws.access.key= "will be sent if needed to run the app for connection to aws s3 for image storage"
- 		
-* aws.secret.key = "will be sent if needed to run the app for connection to aws s3 for image storage"
+* Clone the front end from github with: git clone outgitrepo.git and run it with any IDE of your choice ( suggest visual studio ). After installation, run: npm install ( To install all dependencies). 
 
-* s3.region.name=us-east-2
+* Open the app in terminal ( or command line ) or IDE and run : ng serve -o . This will open the frontend in your default browser. 
 
-* s3.bucket.name=”will be sent if needed to run the app for connection to aws s3 for image storage”
