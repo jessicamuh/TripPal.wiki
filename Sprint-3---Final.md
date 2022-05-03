@@ -23,6 +23,7 @@ Burndown Chart located: https://github.com/jessicamuh/TripPal/blob/main/document
 -Do you see any impediment that prevents you or the Development Team from meeting the Sprint Goal? What are the impediments? What is your impediment removal plan?
 
 Daily Scrum Evidence: 
+
 https://github.com/jessicamuh/TripPal/blob/main/documentation/Screenshot%202022-05-03%20100336.png
 
 https://github.com/jessicamuh/TripPal/blob/main/documentation/Screenshot%202022-05-03%20100355.png
