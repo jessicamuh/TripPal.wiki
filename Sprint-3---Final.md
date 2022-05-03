@@ -22,7 +22,9 @@ Burndown Chart located: https://github.com/jessicamuh/TripPal/blob/main/document
 -What will you do in the next 24 hours to help the Development Team meet the Sprint Goal? Annotate your team's response so it's clear which team members plan to do which activities.
 -Do you see any impediment that prevents you or the Development Team from meeting the Sprint Goal? What are the impediments? What is your impediment removal plan?
 
+Daily Scrum Evidence: https://github.com/jessicamuh/TripPal/blob/main/documentation/Screenshot%202022-05-03%20100336.png
 
+https://github.com/jessicamuh/TripPal/blob/main/documentation/Screenshot%202022-05-03%20100355.png
 
 > There is evidence that you paired or mobbed on your code. The evidence could be a photo or video of your team working together, or it could be some other kind of evidence. The evidence is included in your git’s repo.
 
